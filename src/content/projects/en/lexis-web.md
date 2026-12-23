@@ -57,7 +57,7 @@ work:
         alt: "Payment declined, with options to retry or write on WhatsApp"
 result: "The site is being developed by the Lexis team and hasn't launched yet, so there are no metrics to report. What the team is building from: one set of components for five lines of business and two brands, accessibility decisions documented pair by pair, and every page specified at three breakpoints."
 lesson: "In a sector built on precision, the design system is part of the argument. Reserving a typeface for verifiable data, so a citation always looks like a citation, earns more trust than any claim about AI."
-nextSlug: heka
+nextSlug: lexis-total
 ---
 
 ## Context

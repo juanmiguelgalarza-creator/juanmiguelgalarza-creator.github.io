@@ -2,7 +2,7 @@
 order: 1
 slug: lexis
 category: LegalTech
-title: Lexis App
+title: "Lexis · App"
 thesis: "Designing a legal AI app that lawyers could trust, not just use."
 role: "Product Designer, UX/UI"
 dates: "Oct 2024 – Apr 2025"

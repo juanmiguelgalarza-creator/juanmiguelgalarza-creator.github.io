@@ -57,7 +57,7 @@ work:
         alt: "Pago rechazado, con opciones para reintentar o escribir por WhatsApp"
 result: "El sitio está en desarrollo por el equipo de Lexis y todavía no se lanza, así que aún no hay métricas que reportar. Lo que el equipo tiene para construir: un solo set de componentes para cinco líneas de negocio y dos marcas, decisiones de accesibilidad documentadas par por par, y cada página especificada en tres puntos de ruptura."
 lesson: "En un sector que vive de la precisión, el sistema de diseño también es parte del argumento. Reservar una tipografía para los datos verificables, para que una cita siempre se vea como una cita, genera más confianza que cualquier promesa sobre inteligencia artificial."
-nextSlug: heka
+nextSlug: lexis-total
 ---
 
 ## Contexto

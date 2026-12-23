@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 6
 slug: quore
 category: Brand & Web
 title: Quore
